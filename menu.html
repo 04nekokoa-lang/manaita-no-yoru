@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--サイトの横幅を、見ているデバイスに合わせて表示するという指示-->
+
+  <title>架空居酒屋 まな板の夜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+
+<h1 class="shop-name">お料理</h1>
+
+<p>
+  季節の魚を中心に、素材の味を活かした料理をご用意しています。
+</p>
+
+<section class="menu-list">
+
+ <div class="menu-card fade-up delay-1">
+  <img src="images/food1.jpg" alt="刺身の盛り合わせ">
+
+  <div class="menu-text">
+  <h2>刺身の盛り合わせ</h2>
+  <p>新鮮な刺身</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+ <div class="menu-card fade-up delay-2">
+  <img src="images/food3.jpg" alt="焼き魚">
+  <div class="menu-text">
+  <h2>本日の焼き魚</h2>
+  <p>シンプルな塩焼き。</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+ <div class="menu-card fade-up delay-3">
+  <img src="images/food4.JPG" alt="からあげ">
+  <div class="menu-text">
+  <h2>からあげ</h2>
+  <p>ジューシーな一口サイズ</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+ <div class="menu-card fade-up delay-4">
+  <img src="images/food5.jpg" alt="きゅうり">
+  <div class="menu-text">
+  <h2>梅きゅうり</h2>
+  <p>みずみずしく、さっぱりと。</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+  <div class="menu-card fade-up delay-5">
+  <img src="images/food6.jpg" alt="牡蠣">
+
+  <div class="menu-text">
+  <h2>牡蠣</h2>
+  <p>濃厚な海のミルク。</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+   <div class="menu-card fade-up delay-6">
+  <img src="images/food2.JPG" alt="コロッケ">
+  <div class="menu-text">
+  <h2>カニクリームコロッケ</h2>
+  <p>ほくほくな優しい味わい。</p>
+  <p class="price">¥780</p>
+  </div>
+ </div>
+
+</section>
+
+<nav class="global-nav">
+  <ul>
+    <li><a href="index.html">トップ</a></li>
+    <li><a href="menu.html">お料理</a></li>
+    <li><a href="drink.html">お飲み物</a></li>
+    <li><a href="access.html">アクセス</a></li>
+  </ul>
+</nav>
+
+<!--Jaba Script-->
+<script>
+  const targets = document.querySelectorAll('.menu-card');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+      }
+    });
+  });
+
+  targets.forEach(target => {
+    observer.observe(target);
+  });
+</script>
+
+</body>
+</html>
